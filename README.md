@@ -1,4 +1,4 @@
-# 👋 Hi, I’m **Prem Raj**
+# 👋 Hi, I’m **Prem Nihal Raj Bolli**
 ### **MongoDB DBA | DevOps Engineer | Cloud Infrastructure Automation**
 
 I specialize in building **high-availability MongoDB clusters**, automating cloud environments with **Terraform**, and implementing **DevOps pipelines** using modern tooling. My work spans **MongoDB administration (7.x/8.x)**, infrastructure automation, performance tuning, backup/restore strategies, monitoring, and scaling across **Mac, WSL, Rocky Linux, and AWS**.
