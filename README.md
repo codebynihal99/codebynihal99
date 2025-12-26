@@ -1,13 +1,13 @@
-# 👋 Hi, I’m **Prem Nihal Raj Bolli**
+#  Hi, I’m **Prem Nihal Raj Bolli**
 ### **MongoDB DBA | DevOps Engineer | Cloud Infrastructure Automation**
 
 I specialize in building **high-availability MongoDB clusters**, automating cloud environments with **Terraform**, and implementing **DevOps pipelines** using modern tooling. My work spans **MongoDB administration (7.x/8.x)**, infrastructure automation, performance tuning, backup/restore strategies, monitoring, and scaling across **Mac, WSL, Rocky Linux, and AWS**.
 
 ---
 
-## 🚀 What I Do
+##  What I Do
 
-### 🗄️ **MongoDB DBA (Primary Expertise)**
+###  **MongoDB DBA (Primary Expertise)**
 - Replica sets, sharding, high availability & disaster recovery  
 - Backup & restore (mongodump, snapshots, PITR)  
 - Indexing strategy, profiler analysis, query performance tuning  
@@ -15,7 +15,7 @@ I specialize in building **high-availability MongoDB clusters**, automating clou
 - Prometheus + Grafana monitoring stack  
 - MongoDB Atlas provisioning & automation using Terraform  
 
-### ⚙️ **DevOps Engineering**
+###  **DevOps Engineering**
 - Terraform (AWS + MongoDB Atlas modules)  
 - Docker, Docker Compose  
 - Git, GitHub Actions, CI/CD workflows  
@@ -24,7 +24,7 @@ I specialize in building **high-availability MongoDB clusters**, automating clou
 - Prometheus exporters, PMM setup, Grafana dashboards  
 - Linux administration, systemd services, logging & monitoring  
 
-### ☁️ **Cloud (AWS + Hybrid Infrastructure)**
+###  **Cloud (AWS + Hybrid Infrastructure)**
 - EC2 provisioning using Terraform  
 - IAM, Security Groups, VPC networking basics  
 - S3 for snapshots, logs, and artifact storage  
@@ -32,7 +32,7 @@ I specialize in building **high-availability MongoDB clusters**, automating clou
 
 ---
 
-## 🛠️ Tech Stack & Tools
+##  Tech Stack & Tools
 
 **Databases:**  
 MongoDB (Enterprise + Community, 7.x / 8.x), PostgreSQL (basics)
@@ -45,36 +45,36 @@ Python, Bash, YAML, JSON, Markdown
 
 ---
 
-## 📦 Highlighted Projects
+##  Highlighted Projects
 
-### 🔹 **Production-Ready MongoDB Atlas Cluster (Terraform)**
+###  **Production-Ready MongoDB Atlas Cluster (Terraform)**
 - Fully automated Atlas project & cluster creation  
 - Database users, IP access lists, backups, and security configuration  
 - Git-controlled Infrastructure-as-Code workflow  
 
-### 🔹 **3-Node On-Prem MongoDB Replica Set**
+###  **3-Node On-Prem MongoDB Replica Set**
 - High availability setup on three Rocky Linux VMs  
 - Backup pipelines, snapshot verification, disaster recovery testing  
 - Exporter + Grafana monitoring integration  
 
-### 🔹 **Dockerized MongoDB Replica Set**
+###  **Dockerized MongoDB Replica Set**
 - Local development replica set  
 - Automated scripts, health checks, and initialization  
 
-### 🔹 **DevOps Automation Workflows**
+###  **DevOps Automation Workflows**
 - Ansible playbooks for MongoDB installation & configuration  
 - Terraform EC2 provisioning for dev/test clusters  
 
 ---
 
-## 📚 Currently Learning
+##  Currently Learning
 - Kubernetes (future DB operator workloads)  
 - Advanced Terraform modules & reusable IaC patterns  
 - AWS DevOps concepts  
 
 ---
 
-## 📚 Currently Learning
+##  Currently Learning
 - Kubernetes & Operators for database workload automation  
 - Advanced Terraform Cloud workflows & reusable module patterns  
 - AWS DevOps (ECR, ECS, IAM, VPC, CI/CD pipelines)  
